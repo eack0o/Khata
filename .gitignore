@@ -1,0 +1,10 @@
+*.apk
+*.aab
+*.dex
+*.class
+*.keystore
+*.jks
+build/
+.DS_Store
+cloud/.wrangler/
+cloud/node_modules/

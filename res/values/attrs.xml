@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="khataBg" format="color" />
+    <attr name="khataSurface" format="color" />
+    <attr name="khataBorder" format="color" />
+    <attr name="khataText" format="color" />
+    <attr name="khataMuted" format="color" />
+    <attr name="khataAccent" format="color" />
+    <attr name="khataOnAccent" format="color" />
+    <attr name="khataIncome" format="color" />
+    <attr name="khataExpense" format="color" />
+    <attr name="khataDangerBg" format="color" />
+    <attr name="khataChipBg" format="color" />
+    <attr name="khataIsDark" format="boolean" />
+</resources>

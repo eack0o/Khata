@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default (Monochrome) -->
+    <style name="Theme.Khata.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6F6F4</item>
+        <item name="android:statusBarColor">#F6F6F4</item>
+        <item name="android:navigationBarColor">#F6F6F4</item>
+        <item name="android:colorAccent">#161616</item>
+        <item name="android:colorControlActivated">#161616</item>
+        <item name="android:textColorPrimary">#161616</item>
+        <item name="android:textColorSecondary">#6B6B68</item>
+        <item name="khataBg">#F6F6F4</item>
+        <item name="khataSurface">#FFFFFF</item>
+        <item name="khataBorder">#E4E4E0</item>
+        <item name="khataText">#161616</item>
+        <item name="khataMuted">#6B6B68</item>
+        <item name="khataAccent">#161616</item>
+        <item name="khataOnAccent">#FFFFFF</item>
+        <item name="khataIncome">#157347</item>
+        <item name="khataExpense">#B42318</item>
+        <item name="khataDangerBg">#FDECEC</item>
+        <item name="khataChipBg">#EFEFEB</item>
+        <item name="khataIsDark">false</item>
+    </style>
+
+    <style name="Theme.Khata.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0F0F10</item>
+        <item name="android:statusBarColor">#0F0F10</item>
+        <item name="android:navigationBarColor">#0F0F10</item>
+        <item name="android:colorAccent">#F1F1F0</item>
+        <item name="android:colorControlActivated">#F1F1F0</item>
+        <item name="android:textColorPrimary">#F1F1F0</item>
+        <item name="android:textColorSecondary">#98989D</item>
+        <item name="khataBg">#0F0F10</item>
+        <item name="khataSurface">#18181A</item>
+        <item name="khataBorder">#2A2A2E</item>
+        <item name="khataText">#F1F1F0</item>
+        <item name="khataMuted">#98989D</item>
+        <item name="khataAccent">#F1F1F0</item>
+        <item name="khataOnAccent">#0F0F10</item>
+        <item name="khataIncome">#3FB950</item>
+        <item name="khataExpense">#F85149</item>
+        <item name="khataDangerBg">#2C1616</item>
+        <item name="khataChipBg">#242428</item>
+        <item name="khataIsDark">true</item>
+    </style>
+
+    <!-- Forest (Deep pine & sage parchment) -->
+    <style name="Theme.Khata.Forest.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F3F5F0</item>
+        <item name="android:statusBarColor">#F3F5F0</item>
+        <item name="android:navigationBarColor">#F3F5F0</item>
+        <item name="android:colorAccent">#1D5B42</item>
+        <item name="android:colorControlActivated">#1D5B42</item>
+        <item name="android:textColorPrimary">#16231C</item>
+        <item name="android:textColorSecondary">#5A6B60</item>
+        <item name="khataBg">#F3F5F0</item>
+        <item name="khataSurface">#FCFDFA</item>
+        <item name="khataBorder">#D6DED2</item>
+        <item name="khataText">#16231C</item>
+        <item name="khataMuted">#5A6B60</item>
+        <item name="khataAccent">#1D5B42</item>
+        <item name="khataOnAccent">#FFFFFF</item>
+        <item name="khataIncome">#176B45</item>
+        <item name="khataExpense">#B33A2E</item>
+        <item name="khataDangerBg">#FBECE9</item>
+        <item name="khataChipBg">#E6ECE2</item>
+        <item name="khataIsDark">false</item>
+    </style>
+
+    <style name="Theme.Khata.Forest.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0E1512</item>
+        <item name="android:statusBarColor">#0E1512</item>
+        <item name="android:navigationBarColor">#0E1512</item>
+        <item name="android:colorAccent">#4AA97B</item>
+        <item name="android:colorControlActivated">#4AA97B</item>
+        <item name="android:textColorPrimary">#ECF3EE</item>
+        <item name="android:textColorSecondary">#8CA396</item>
+        <item name="khataBg">#0E1512</item>
+        <item name="khataSurface">#15201B</item>
+        <item name="khataBorder">#25372E</item>
+        <item name="khataText">#ECF3EE</item>
+        <item name="khataMuted">#8CA396</item>
+        <item name="khataAccent">#4AA97B</item>
+        <item name="khataOnAccent">#0B1410</item>
+        <item name="khataIncome">#4CC38A</item>
+        <item name="khataExpense">#F07167</item>
+        <item name="khataDangerBg">#2E1918</item>
+        <item name="khataChipBg">#1E2C25</item>
+        <item name="khataIsDark">true</item>
+    </style>
+
+    <!-- Terracotta (Warm clay brick & linen sand) -->
+    <style name="Theme.Khata.Terracotta.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F7F1EB</item>
+        <item name="android:statusBarColor">#F7F1EB</item>
+        <item name="android:navigationBarColor">#F7F1EB</item>
+        <item name="android:colorAccent">#B24A2B</item>
+        <item name="android:colorControlActivated">#B24A2B</item>
+        <item name="android:textColorPrimary">#261A14</item>
+        <item name="android:textColorSecondary">#786154</item>
+        <item name="khataBg">#F7F1EB</item>
+        <item name="khataSurface">#FFFDF9</item>
+        <item name="khataBorder">#E6D8CB</item>
+        <item name="khataText">#261A14</item>
+        <item name="khataMuted">#786154</item>
+        <item name="khataAccent">#B24A2B</item>
+        <item name="khataOnAccent">#FFFFFF</item>
+        <item name="khataIncome">#246A4F</item>
+        <item name="khataExpense">#A9261E</item>
+        <item name="khataDangerBg">#FCECE9</item>
+        <item name="khataChipBg">#EFE4D9</item>
+        <item name="khataIsDark">false</item>
+    </style>
+
+    <style name="Theme.Khata.Terracotta.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#16100D</item>
+        <item name="android:statusBarColor">#16100D</item>
+        <item name="android:navigationBarColor">#16100D</item>
+        <item name="android:colorAccent">#E07A54</item>
+        <item name="android:colorControlActivated">#E07A54</item>
+        <item name="android:textColorPrimary">#F6ECE4</item>
+        <item name="android:textColorSecondary">#AC9487</item>
+        <item name="khataBg">#16100D</item>
+        <item name="khataSurface">#211814</item>
+        <item name="khataBorder">#382922</item>
+        <item name="khataText">#F6ECE4</item>
+        <item name="khataMuted">#AC9487</item>
+        <item name="khataAccent">#E07A54</item>
+        <item name="khataOnAccent">#190F0B</item>
+        <item name="khataIncome">#56B88D</item>
+        <item name="khataExpense">#F26D66</item>
+        <item name="khataDangerBg">#311A18</item>
+        <item name="khataChipBg">#2D211B</item>
+        <item name="khataIsDark">true</item>
+    </style>
+
+    <!-- Cobalt (Cool slate blue & ice paper) -->
+    <style name="Theme.Khata.Cobalt.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F1F4F9</item>
+        <item name="android:statusBarColor">#F1F4F9</item>
+        <item name="android:navigationBarColor">#F1F4F9</item>
+        <item name="android:colorAccent">#1E4E9E</item>
+        <item name="android:colorControlActivated">#1E4E9E</item>
+        <item name="android:textColorPrimary">#101A2C</item>
+        <item name="android:textColorSecondary">#5A6880</item>
+        <item name="khataBg">#F1F4F9</item>
+        <item name="khataSurface">#FFFFFF</item>
+        <item name="khataBorder">#D7DFEC</item>
+        <item name="khataText">#101A2C</item>
+        <item name="khataMuted">#5A6880</item>
+        <item name="khataAccent">#1E4E9E</item>
+        <item name="khataOnAccent">#FFFFFF</item>
+        <item name="khataIncome">#157347</item>
+        <item name="khataExpense">#B92D38</item>
+        <item name="khataDangerBg">#FDECEE</item>
+        <item name="khataChipBg">#E4EAF4</item>
+        <item name="khataIsDark">false</item>
+    </style>
+
+    <style name="Theme.Khata.Cobalt.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0D121B</item>
+        <item name="android:statusBarColor">#0D121B</item>
+        <item name="android:navigationBarColor">#0D121B</item>
+        <item name="android:colorAccent">#6495ED</item>
+        <item name="android:colorControlActivated">#6495ED</item>
+        <item name="android:textColorPrimary">#EDF2FA</item>
+        <item name="android:textColorSecondary">#8E9EB8</item>
+        <item name="khataBg">#0D121B</item>
+        <item name="khataSurface">#141C2B</item>
+        <item name="khataBorder">#24314A</item>
+        <item name="khataText">#EDF2FA</item>
+        <item name="khataMuted">#8E9EB8</item>
+        <item name="khataAccent">#6495ED</item>
+        <item name="khataOnAccent">#0B111C</item>
+        <item name="khataIncome">#46C080</item>
+        <item name="khataExpense">#F46B78</item>
+        <item name="khataDangerBg">#2D1820</item>
+        <item name="khataChipBg">#1C273B</item>
+        <item name="khataIsDark">true</item>
+    </style>
+</resources>
