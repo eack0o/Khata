@@ -55,12 +55,7 @@ Package: `com.khata.expensetracker` · Version: `0.7.0` (`versionCode 46`) · Mi
 - All sync requests disable HTTP redirects so bearer tokens cannot leak to other hosts.
 
 ### Optional Bring-Your-Own Cloudflare D1 Sync
-No Khata account, no email OTP, and no middleman Worker required. Connect directly to your own Cloudflare D1 database:
-
-1. In Cloudflare Dashboard -> **Storage & databases -> D1 SQL database**, create a database and copy the **Database ID** (UUID).
-2. Copy your 32-character **Account ID** from the dashboard URL or sidebar.
-3. Go to **Manage Account -> Account API tokens -> Create Token** -> create a custom token with **Account -> D1 -> Edit** permission only (do not use a Global API Key).
-4. In Khata, open **Settings -> Cloud & Backup**, paste all three values, and tap **Test & Save**.
+No Khata account, no email OTP, and no middleman Worker required. Connect directly to your own Cloudflare D1 database — see the full step-by-step guide in [CLOUDFLARE_SETUP.md](CLOUDFLARE_SETUP.md).
 
 Details:
 - Tables (`categories`, `entries`, `loans`, `user_budgets`) are created automatically on first connect (`cloud/schema.sql` is included for reference only).
